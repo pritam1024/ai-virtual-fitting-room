@@ -28,5 +28,3 @@ To be added: Streamlit or Flask app entry point.
 - `virtual_fitting_room/ui/` - User interface code
 - `virtual_fitting_room/gpt_integration/` - GPT/image model integration
 
-## Reference
-Based on: https://medium.com/data-science-collective/virtual-fitting-room-building-a-clothes-try-on-app-with-gpt-image-1-fb066a00962b
